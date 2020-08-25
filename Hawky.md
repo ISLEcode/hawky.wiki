@@ -1,5 +1,3 @@
-![](https://avatars1.githubusercontent.com/u/20255067?s=200&v=4)
-
 In resume, the deliverables of each project are:
 
 -  **Hawky**
