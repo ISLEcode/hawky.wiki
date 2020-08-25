@@ -8,7 +8,7 @@ Each project has a dedicated wiki page:
 
   - [Hawky](./Hawky)
   - [Make-Bootstrap](./Make-Bootstrap)
-  - [ISoC56](./ISoC56.md)
+  - [ISoC56](./ISoC56)
 
   [hawky]:          https://github.com/ISLEcode/hawky
   [make-bootstrap]: https://github.com/ISLEcode/make-bootstrap
