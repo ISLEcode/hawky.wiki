@@ -1,11 +1,13 @@
-  - [Language component, patterns, and extensions](#s1)
-  - [Core framework](#s2)
-  - [Essential runtime packages](#s3)
-  - [Optional runtime packages](#s4)
-  - [PHP-implemented build tools](#s5)
 
-  | | | <a name="s1"></a>Language component, patterns, and extensions
+  | | | Table of contents |
   | -----------------: |-| ----------------------------------------------------------------------------------------------------- |
+  | | | [Language component, patterns, and extensions](#s1) |
+  | | | [Core framework](#s2) |
+  | | | [Essential runtime packages](#s3) |
+  | | | [Optional runtime packages](#s4) |
+  | | | [PHP-implemented build tools](#s5) |
+  | | |  
+  | | | <a name="s1"></a>**Language component, patterns, and extensions**
   | [PHP][php-hp]             | [¶][php-gh]         | _The popular general purpose scripting language for web development_ |
   | [ext-curl][extcurl-gh]    |                     | → Curl library support |
   | [ext-dom][extdom-gh]      | [¶][extdom-gh]      | → DOM API |
