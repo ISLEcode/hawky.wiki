@@ -7,7 +7,7 @@
   | [On-demand packages](#s4) | 4. | Packages provided point-solutions for specific requirements and functionality |
   | [Build tools](#s5)        | 5. | Tools used to build HTML5 front-ends (and which overlap [Make-Bootstrap][] |
   | | |  
-  | | | <a name="s1"></a>**PHP base setup**
+  | [:house:](#top) | | <a name="s1"></a>**PHP base setup**
   | [PHP][php-hp]             | [¶][php-gh]         | _The popular general purpose scripting language for web development_ |
   | [ext-curl][extcurl-gh]    |                     | → Curl library support |
   | [ext-dom][extdom-gh]      | [¶][extdom-gh]      | → DOM API |
