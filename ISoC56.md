@@ -31,8 +31,10 @@ This framework is designed with three use cases in mind:
 
 1.  **Headless CMS**
 
-
-
+    We are in the early design stages of re-engineering a university web portal to integrate a multitude of content providers,
+    both internal and external. The project aims significant simplification through the elimination of redundant software
+    components and the installment of university-wide APIs at both the user-interface and data-provider levels. The PHP
+    framework should also provide a well-defined stack and extensive documentation for content providers.
 
   [ait]:            https://github.com/ISLEcode/AIT
   [crystal]:        https://en.wikipedia.org/wiki/Crystal_(programming_language)
