@@ -1,11 +1,11 @@
 
   | | | Table of contents |
   | -----------------: |-| :---------------------------------------------------------------------------------------------------- |
-  | 1. | | [Language component, patterns, and extensions](#s1) |
-  | 2. | | [Core framework](#s2) |
-  | 3. | | [Essential runtime packages](#s3) |
-  | 4. | | [Optional runtime packages](#s4) |
-  | 5. | | [PHP-implemented build tools](#s5) |
+  | Ⅰ. | | [Language component, patterns, and extensions](#s1) |
+  | Ⅱ. | | [Core framework](#s2) |
+  | Ⅲ. | | [Essential runtime packages](#s3) |
+  | Ⅳ. | | [Optional runtime packages](#s4) |
+  | Ⅴ. | | [PHP-implemented build tools](#s5) |
   | | |  
   | | | <a name="s1"></a>**Language component, patterns, and extensions**
   | [PHP][php-hp]             | [¶][php-gh]         | _The popular general purpose scripting language for web development_ |
