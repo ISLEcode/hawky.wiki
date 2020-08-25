@@ -1,4 +1,4 @@
-Welcome to the hawky wiki!
+![](https://avatars1.githubusercontent.com/u/20255067?s=200&v=4)
 
 The [Hawky][] project started off as an experiment to wrap a static site generator around [Pandoc][] — a long time goal we have
 at [ISLE][islecode], preferring Pandoc over all other Markdown implementations for its superior capabilities. This remains our
