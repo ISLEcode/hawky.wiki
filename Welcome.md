@@ -4,6 +4,7 @@ The [Hawky][] project started off as an experiment to wrap a static site generat
 at [ISLE][islecode], preferring Pandoc over all other Markdown implementations for its superior capabilities. This remains our
 goal. However it rapidly turned out that this exercise could also be the opportunity to rejuvenate the aging _ISLE Dragonly PHP_
 framework; it hence became an **ISLE Summer of Code** project (_ISoC #56_). Another by-product of the **Hawky** project is the
+[Make-Bootstrap][] project to deliver a _make(1)_ driven workflow for delivering HTML5 frontends using [Bootstrap][].
 
 
 In resume, the deliverables of each project are:
@@ -26,6 +27,8 @@ In resume, the deliverables of each project are:
 
 
 
+  [hawky]:          https://github.com/ISLEcode/hawky
+  [make-bootstrap]: https://github.com/ISLEcode/make-bootstrap
   [islecode]:       https://github.cim/ISLEcode
   [github]:         https://github.com
   [github pages]:   https://pages.github.com
