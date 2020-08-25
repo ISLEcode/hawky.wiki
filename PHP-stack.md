@@ -26,7 +26,7 @@
   | [PSR 17][psr17-hp]        |                     | → HTTP factories |
   | [PSR 18][psr18-hp]        |                     | → HTTP client |
   | | |  
-  | [:top:](#top) | | <a name="s2"></a>**Core framework**
+  | | [:top:](#top) | <a name="s2"></a>**Core framework**
   | [Symfony][symfony-hp]     | [¶][symfony-gh]     | _Set of reusable PHP components and a PHP framework for web projects_ |
   | [Console][sy-cli-hp]      | [¶][sy-cli-gh]      | → Console component |
   | [Event dispatch][sy-ed-hp]| [¶][sy-ed-gh]       | → Event dispatcher component |
