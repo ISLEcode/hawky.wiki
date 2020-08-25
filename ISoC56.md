@@ -1,4 +1,4 @@
-<img src="https://avatars1.githubusercontent.com/u/20255067?s=200&v=4" align="center">
+<img src="https://avatars1.githubusercontent.com/u/20255067?s=200&v=4" align="right" style="padding-bottom: 20px">
 
 The **ISLE Dragonfly Factory**, whose first foundations were layed down in the late 1980s, has been significantly overhauled, and
 modernised into the [ISLE AIT Framework][ait]. The original factory covered may programming languages, amongst which PHP. Support
