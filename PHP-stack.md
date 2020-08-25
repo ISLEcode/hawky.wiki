@@ -1,13 +1,13 @@
 
   | | | Table of contents |
   | -----------------: |-| :---------------------------------------------------------------------------------------------------- |
-  | Ⅰ. | | [Language component, patterns, and extensions](#s1) |
-  | Ⅱ. | | [Core framework](#s2) |
-  | Ⅲ. | | [Essential runtime packages](#s3) |
-  | Ⅳ. | | [Optional runtime packages](#s4) |
-  | Ⅴ. | | [PHP-implemented build tools](#s5) |
+  | [PHP base setup](#s1)     | 1. | Language component, patterns and required extension librariries |
+  | [Core framework](#s2)     | 2. | The core framework which is required for all applications |
+  | [Essential packages](#s3) | 3. | Frequently used packages which will be used in all but _slim_ environments |
+  | [On-demand packages](#s4) | 4. | Packages provided point-solutions for specific requirements and functionality |
+  | [Build tools](#s5)        | 5. | Tools used to build HTML5 front-ends (and which overlap [Make-Bootstrap][] |
   | | |  
-  | | | <a name="s1"></a>**Language component, patterns, and extensions**
+  | | | <a name="s1"></a>**PHP base setup**
   | [PHP][php-hp]             | [¶][php-gh]         | _The popular general purpose scripting language for web development_ |
   | [ext-curl][extcurl-gh]    |                     | → Curl library support |
   | [ext-dom][extdom-gh]      | [¶][extdom-gh]      | → DOM API |
@@ -41,7 +41,7 @@
   | [Var-dumper][sf-vdump-hp] | [¶][sf-vdump-gh]    | → Mechanism for exploring and dumping PHP variables |
   | [YAML][sf-yaml-hp]        | [¶][sf-yaml-gh]     | → YAML component |
   | | |  
-  | | | <a name="s3"></a>**Essential runtime packages**
+  | | | <a name="s3"></a>**Essential packages**
   | [CA-bundle][cabundle-gh]  |                     | Find path to system CA bundle (with fallback to the Mozilla CA bundle) |
   | [Climate][climate-hp]     | [¶][climate-gh]     | Terminal output colored text, special formatting, and more |
   | [Crontab][cron-gh]        |                     | Cron syntax handling in PHP |
@@ -71,11 +71,11 @@
   | [Watcher][reswatcher-hp]  | [¶][reswatcher-gh]  | Resource watcher using Symfony Finder |
   | [Whoops][whoops-hp]       | [¶][whoops-gh]      | Deal with errors and exceptions in a less painful way |
   | | |  
-  | | | <a name="s4"></a>**Optional runtime packages**
+  | | | <a name="s4"></a>**On-demand packages**
   | [Parsedown][pdown-hp]     | [¶][pdown-gh]       | Self-described as _better Markdown parser in PHP_ |
   | [Parsedown-extra][pdownx-gh] |                  | → Extension that adds [Markdown Extra][md-extra] support |
   | | |  
-  | | | <a name="s5"></a>**PHP-implemented build tools**
+  | | | <a name="s5"></a>**Build tools**
   | [HTML minifier][html-min-gh] |                  | HTML compressor and minifier |
   | [Minify][minify-hp]       | [¶][minify-gh]      | CSS & JavaScript minifier, in PHP |
   | [SCSSPHP][scssphp-hp]     | [¶][scssphp-gh]     | Compiler for SCSS written in PHP |
@@ -188,3 +188,4 @@
   [phpfig-hp]:          https://www.php-fig.org
   [phpfig-gh]:          https://github.com/php-fig/fig-standards
   [phpfig-psr]:         https://www.php-fig.org/psr
+  [make-bootstrap]:     https://github.com/ISLEcode/make-bootstrap
