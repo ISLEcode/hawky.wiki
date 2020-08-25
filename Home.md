@@ -7,8 +7,8 @@ framework; it hence became an **ISLE Summer of Code** project (_ISoC #56_). Anot
 Each project has a dedicated wiki page:
 
   - [Hawky](./Hawky)
-  - [[Make-Bootstrap|Make-Bootstrap.md]]
-  - [[ISoC56|ISoC56.md]]
+  - [Make-Bootstrap](./Make-Bootstrap)
+  - [ISoC56](./ISoC56.md)
 
   [hawky]:          https://github.com/ISLEcode/hawky
   [make-bootstrap]: https://github.com/ISLEcode/make-bootstrap
