@@ -1,5 +1,10 @@
+  - [Language component, patterns, and extensions](#s1)
+  - [Core framework](#s2)
+  - [Essential runtime packages](#s3)
+  - [Optional runtime packages](#s4)
+  - [PHP-implemented build tools](#s5)
 
-  | | | Language component, patterns, and extensions
+  | | | <a name="s1"></a>Language component, patterns, and extensions
   | -----------------: |-| ----------------------------------------------------------------------------------------------------- |
   | [PHP][php-hp]             | [¶][php-gh]         | _The popular general purpose scripting language for web development_ |
   | [ext-curl][extcurl-gh]    |                     | → Curl library support |
@@ -19,7 +24,7 @@
   | [PSR 17][psr17-hp]        |                     | → HTTP factories |
   | [PSR 18][psr18-hp]        |                     | → HTTP client |
   | | |  
-  | | | **Core framework**
+  | | | <a name="s2"></a>**Core framework**
   | [Symfony][symfony-hp]     | [¶][symfony-gh]     | _Set of reusable PHP components and a PHP framework for web projects_ |
   | [Console][sy-cli-hp]      | [¶][sy-cli-gh]      | → Console component |
   | [Event dispatch][sy-ed-hp]| [¶][sy-ed-gh]       | → Event dispatcher component |
@@ -34,7 +39,7 @@
   | [Var-dumper][sf-vdump-hp] | [¶][sf-vdump-gh]    | → Mechanism for exploring and dumping PHP variables |
   | [YAML][sf-yaml-hp]        | [¶][sf-yaml-gh]     | → YAML component |
   | | |  
-  | | | **Essential runtime packages**
+  | | | <a name="s3"></a>**Essential runtime packages**
   | [CA-bundle][cabundle-gh]  |                     | Find path to system CA bundle (with fallback to the Mozilla CA bundle) |
   | [Climate][climate-hp]     | [¶][climate-gh]     | Terminal output colored text, special formatting, and more |
   | [Crontab][cron-gh]        |                     | Cron syntax handling in PHP |
@@ -64,11 +69,11 @@
   | [Watcher][reswatcher-hp]  | [¶][reswatcher-gh]  | Resource watcher using Symfony Finder |
   | [Whoops][whoops-hp]       | [¶][whoops-gh]      | Deal with errors and exceptions in a less painful way |
   | | |  
-  | | | **Optional runtime packages**
+  | | | <a name="s4"></a>**Optional runtime packages**
   | [Parsedown][pdown-hp]     | [¶][pdown-gh]       | Self-described as _better Markdown parser in PHP_ |
   | [Parsedown-extra][pdownx-gh] |                  | → Extension that adds [Markdown Extra][md-extra] support |
   | | |  
-  | | | **PHP-implemented build tools**
+  | | | <a name="s5"></a>**PHP-implemented build tools**
   | [HTML minifier][html-min-gh] |                  | HTML compressor and minifier |
   | [Minify][minify-hp]       | [¶][minify-gh]      | CSS & JavaScript minifier, in PHP |
   | [SCSSPHP][scssphp-hp]     | [¶][scssphp-gh]     | Compiler for SCSS written in PHP |
