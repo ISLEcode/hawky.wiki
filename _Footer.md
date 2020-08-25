@@ -10,7 +10,7 @@
  [h3]:        https://github.com/ISLEcode/hawky/pulls
  [h4]:        https://github.com/ISLEcode/hawky/actions
  [h5]:        https://github.com/ISLEcode/hawky/projects
- [h6]:        https://localhost/sandbox/www/hawky
+ [h6]:        http://localhost/sandbox/www/hawky
  [h7]:        https://github.com/ISLEcode/hawky/security
  [h8]:        https://github.com/ISLEcode/hawky/pulse
  [h9]:        https://github.com/ISLEcode/hawky/settings
@@ -20,7 +20,7 @@
  [m3]:        https://github.com/ISLEcode/make-bootstrap/pulls
  [m4]:        https://github.com/ISLEcode/make-bootstrap/actions
  [m5]:        https://github.com/ISLEcode/make-bootstrap/projects
- [m6]:        localhost/sandbox/www/make-bootstrap
+ [m6]:        http://localhost/sandbox/www/make-bootstrap
  [m7]:        https://github.com/ISLEcode/make-bootstrap/security
  [m8]:        https://github.com/ISLEcode/make-bootstrap/pulse
  [m9]:        https://github.com/ISLEcode/make-bootstrap/settings
