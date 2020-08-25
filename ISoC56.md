@@ -1,6 +1,4 @@
-| > PHP backend framework | ![][hicon] |
-| ----------------------- | ---------- |
-| xx | |
+![][hicon]
 
 The **ISLE Dragonfly Factory**, whose first foundations were layed down in the late 1980s, has been significantly overhauled, and
 modernised into the [ISLE AIT Framework][ait]. The original factory covered may programming languages, amongst which PHP. Support
