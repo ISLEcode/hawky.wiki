@@ -26,7 +26,7 @@
   | [PSR 17][psr17-hp]        |                     | → HTTP factories |
   | [PSR 18][psr18-hp]        |                     | → HTTP client |
   | | |  
-  | [:back:](#top) | | <a name="s2"></a>**Core framework**
+  | [:house:](#top) | | <a name="s2"></a>**Core framework**
   | [Symfony][symfony-hp]     | [¶][symfony-gh]     | _Set of reusable PHP components and a PHP framework for web projects_ |
   | [Console][sy-cli-hp]      | [¶][sy-cli-gh]      | → Console component |
   | [Event dispatch][sy-ed-hp]| [¶][sy-ed-gh]       | → Event dispatcher component |
@@ -41,7 +41,7 @@
   | [Var-dumper][sf-vdump-hp] | [¶][sf-vdump-gh]    | → Mechanism for exploring and dumping PHP variables |
   | [YAML][sf-yaml-hp]        | [¶][sf-yaml-gh]     | → YAML component |
   | | |  
-  | [:back:](#top) | | <a name="s3"></a>**Essential packages**
+  | [:house:](#top) | | <a name="s3"></a>**Essential packages**
   | [CA-bundle][cabundle-gh]  |                     | Find path to system CA bundle (with fallback to the Mozilla CA bundle) |
   | [Climate][climate-hp]     | [¶][climate-gh]     | Terminal output colored text, special formatting, and more |
   | [Crontab][cron-gh]        |                     | Cron syntax handling in PHP |
@@ -71,11 +71,11 @@
   | [Watcher][reswatcher-hp]  | [¶][reswatcher-gh]  | Resource watcher using Symfony Finder |
   | [Whoops][whoops-hp]       | [¶][whoops-gh]      | Deal with errors and exceptions in a less painful way |
   | | |  
-  | [:back:](#top) | | <a name="s4"></a>**On-demand packages**
+  | [:house:](#top) | | <a name="s4"></a>**On-demand packages**
   | [Parsedown][pdown-hp]     | [¶][pdown-gh]       | Self-described as _better Markdown parser in PHP_ |
   | [Parsedown-extra][pdownx-gh] |                  | → Extension that adds [Markdown Extra][md-extra] support |
   | | |  
-  | [:back:](#top) | | <a name="s5"></a>**Build tools**
+  | [:house:](#top) | | <a name="s5"></a>**Build tools**
   | [HTML minifier][html-min-gh] |                  | HTML compressor and minifier |
   | [Minify][minify-hp]       | [¶][minify-gh]      | CSS & JavaScript minifier, in PHP |
   | [SCSSPHP][scssphp-hp]     | [¶][scssphp-gh]     | Compiler for SCSS written in PHP |
