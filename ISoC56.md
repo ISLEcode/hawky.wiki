@@ -1,3 +1,5 @@
+### Overview
+
 The **ISLE Dragonfly Factory**, whose first foundations were layed down in the late 1980s, has been significantly overhauled, and
 modernised into the [ISLE AIT Framework][ait]. The original factory covered many programming languages, amongst which PHP. Support
 for PHP was not retained in the new **AIT Framework** as we had little demand for such support, doing most of our web
@@ -8,7 +10,16 @@ Since however we have booked projects for 2020-2021 which will require large PHP
 **ΙSLE Summer of Code** initiative which we intend to share with whoever finds our goals of interest.
 
 In brief the goal of **ISoC #56** is to assemble a **PHP framework** which facilitates the development of **backend services**
-which will primarily be driven through **RESTful interfaces**, **GitHub Actions**, and **command line or batch automation**.
+which will primarily be driven through **RESTful interfaces**, **GitHub Actions**, and **command line** or **batch automation**.
+
+### Current status
+
+We are still in the discovery phase. Please find a preliminary sketch of the foreseen [PHP stack](./PHP-stack). As we progress
+the stack components will be integrated in the [Hawky] application.
+
+
+### Use cases
+
 This framework is designed with three use cases in mind:
 
 1.  **PWA backend**
