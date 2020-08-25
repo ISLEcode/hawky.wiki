@@ -2,8 +2,8 @@
 
 | | Code | Issues | Pulls | Actions | PMO | Local | Secu. | Pulse | Conf. |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| **Hawky**          |[:octopus:][h1]|[:ant:][h2]|[:shell:][h3]|[:coffee:][h4]|[:kiss:][h5]|[:beer:][h6]|[:pill:][h7]|[:8ball:][h8]|[:blossom:][h9]|
-| **Make-Bootstrap** |[:octopus:][m1]|[:ant:][m2]|[:shell:][m3]|[:coffee:][m4]|[:kiss:][m5]|[:beer:][m6]|[:pill:][m7]|[:8ball:][m8]|[:blossom:][m9]|
+| **Hawky**          |[:octocat:][h1]|[:ant:][h2]|[:shell:][h3]|[:coffee:][h4]|[:kiss:][h5]|[:beer:][h6]|[:pill:][h7]|[:8ball:][h8]|[:blossom:][h9]|
+| **Make-Bootstrap** |[:octocat:][m1]|[:ant:][m2]|[:shell:][m3]|[:coffee:][m4]|[:kiss:][m5]|[:beer:][m6]|[:pill:][m7]|[:8ball:][m8]|[:blossom:][m9]|
 
  [h1]:        https://github.com/ISLEcode/hawky
  [h2]:        https://github.com/ISLEcode/hawky/issues
