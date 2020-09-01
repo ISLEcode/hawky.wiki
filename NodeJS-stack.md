@@ -1,5 +1,8 @@
   | | | Table of contents |
   | -----------------: |-| :---------------------------------------------------------------------------------------------------- |
+  |                           |                     | **General purpose build utilities** |
+  |                           |                     | **Cross₋browser support** |
+  |                           |                     | **Front-end build tool** |
   | [atpfix][atpfix-hp]       | [¶][atpfix-gh]      | PostCSS plugin to parse CSS and add vendor prefixes to CSS rules |
   | [bcli][bcli-hp]           | [¶][bcli-gh]        | Babel command line |
   | [bcore][bcore-hp]         | [¶][bcore-gh]       | Babel compiler core |
@@ -19,7 +22,7 @@
   | [ip][ip-hp]               | [¶][ip-gh]          | IP address utilities |
   | [istbul][istbul-hp]       | [¶][istbul-gh]      | JavaScript test coverage made simple |
   | [jasmin][jasmin-hp]       | [¶][jasmin-gh]      | Behavior Driven Development testing framework for JavaScript |
-  | [jquery][jquery-hp]       | [¶][jquery-gh]      | Fast, small, and feature-rich JavaScript library |
+  | [jquery][jquery-hp]       | [¶][jquery-gh]      | Fast, small, and feature-rich JavaScript library<sup>(<a name="01"></a>)</sup> |
   | [karbst][karbst-hp]       | [¶][karbst-gh]      | Use any browser on BrowserStack! |
   | [karchr][karchr-hp]       | [¶][karchr-gh]      | Launcher for Google Chrome, Google Chrome Canary and Google Chromium |
   | [karfir][karfir-hp]       | [¶][karfir-gh]      | Launcher for Mozilla Firefox. |
@@ -50,6 +53,9 @@
   | [xenv][xenv-hp]           | [¶][xenv-gh]        | Run scripts that set and use environment variables across platforms |
 
 Notes:
+
+<sup>([1](#01))</sup> The jQuery library will progressively be phased out in 2020 and will essentially remain for legacy
+projects.
 
 1.  We currently standardise on [rollup][rollup-hp] for the bundling of Javacsript modules; essentially because this is the tool
     used by the Bootstrap project in their build toolchain. However, [esbuild][esbuild-gh] appears to be an excellent contender,
