@@ -8,11 +8,11 @@
   | [bwatch][bwatch-hp]       | [¶][bwatch-gh]      | Checks file sizes, ensuring bundled browser assets don't jump in file size |
   | [ccss][ccss-hp]           | [¶][ccss-gh]        | Fast and efficient CSS optimizer for any modern browser |
   | [ccsscli][ccsscli-hp]     | [¶][ccsscli-gh]     | Command-line interface to clean-css - fast and efficient CSS optimizer |
+  | [esbuild][esbuild-gh]     |                     | Extremely fast Javascript/Typescript bundler and minifier |
   | [eslcorn][eslcorn-hp]     | [¶][eslcorn-gh]     | Various awesome ESLint rules |
   | [eslimp][eslimp-hp]       | [¶][eslimp-gh]      | Support linting of ES2015+ (ES6+) import/export syntax |
   | [eslint][eslint-hp]       | [¶][eslint-gh]      | Identify and report on patterns found in ECMAScript/JavaScript code |
   | [eslxo][eslxo-hp]         | [¶][eslxo-gh]       | Opinionated but configurable ESLint wrapper with lots of goodies included |
-  | [esbuild][esbuild-gh]     |                     | Extremely fast Javascript/Typescript bundler and minifier |
   | [fusv][fusv-hp]           | [¶][fusv-gh]        | A simple tool to check for unused Sass variables in a directory |
   | [glob][glob-hp]           | [¶][glob-gh]        | Match files using the patterns the shell uses, like stars and stuff |
   | [hamsim][hamsim-hp]       | [¶][hamsim-gh]      | Simulate gestures |
