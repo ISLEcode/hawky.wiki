@@ -18,11 +18,11 @@
   | [fusv][fusv-hp]           | [¶][fusv-gh]        | A simple tool to check for unused Sass variables in a directory |
   | [glob][glob-hp]           | [¶][glob-gh]        | Match files using the patterns the shell uses, like stars and stuff |
   | [hamsim][hamsim-hp]       | [¶][hamsim-gh]      | Simulate gestures |
-  | [hugobin][hugobin-hp]     | [¶][hugobin-gh]     | Binary wrapper for Hugo |
+  | [hugobin][hugobin-hp]     | [¶][hugobin-gh]     | Binary wrapper for Hugo<sup>(<a name="04">4</a>)</sup> |
   | [ip][ip-hp]               | [¶][ip-gh]          | IP address utilities |
   | [istbul][istbul-hp]       | [¶][istbul-gh]      | JavaScript test coverage made simple |
   | [jasmin][jasmin-hp]       | [¶][jasmin-gh]      | Behavior Driven Development testing framework for JavaScript |
-  | [jquery][jquery-hp]       | [¶][jquery-gh]      | Fast, small, and feature-rich JavaScript library<sup>(<a name="01"></a>)</sup> |
+  | [jquery][jquery-hp]       | [¶][jquery-gh]      | Fast, small, and feature-rich JavaScript library<sup>(<a name="01">1</a>)</sup> |
   | [karbst][karbst-hp]       | [¶][karbst-gh]      | Use any browser on BrowserStack! |
   | [karchr][karchr-hp]       | [¶][karchr-gh]      | Launcher for Google Chrome, Google Chrome Canary and Google Chromium |
   | [karfir][karfir-hp]       | [¶][karfir-gh]      | Launcher for Mozilla Firefox. |
@@ -38,18 +38,19 @@
   | [pcsscli][pcsscli-hp]     | [¶][pcsscli-gh]     | PostCSS CLI |
   | [popper][popper-hp]       | [¶][popper-gh]      | Tooltip & popover positioning engine |
   | [postcss][postcss-hp]     | [¶][postcss-gh]     | Tool for transforming styles with JS plugins |
-  | [rollup][rollup-hp]       | [¶][rollup-gh]      | Rollup is a module bundler for JavaScript |
+  | [rollup][rollup-hp]       | [¶][rollup-gh]      | Rollup is a module bundler for JavaScript<sup>(<a name="02">2</a>)</sup> |
   | [runall][runall-hp]       | [¶][runall-gh]      | A CLI tool to run multiple npm-scripts in parallel or sequential. |
   | [rupba][rupba-hp]         | [¶][rupba-gh]       | Rollup plugin for seamless integration between Rollup and Babel |
   | [rupcjs][rupcjs-hp]       | [¶][rupcjs-gh]      | Convert CommonJS modules to ES6, so they can be used with Rollup |
   | [rupist][rupist-hp]       | [¶][rupist-gh]      | Seamless integration between Rollup and Istanbul. |
   | [rupnode][rupnode-hp]     | [¶][rupnode-gh]     | Node resolution algorithm plugin to detect third party modules |
-  | [shjs][shjs-hp]           | [¶][shjs-gh]        | Unix shell commands for Node.js |
   | [sirv][sirv-hp]           | [¶][sirv-gh]        | Lightweight CLI program to serve static sites~! |
   | [slint][slint-hp]         | [¶][slint-gh]       | Mighty, modern linter |
   | [slintbs][slintbs-hp]     | [¶][slintbs-gh]     | Default stylelint config used by Bootstrap |
   | [terser][terser-hp]       | [¶][terser-gh]      | A JavaScript parser and mangler/compressor toolkit for ES6+ |
   | [vnujar][vnujar-hp]       | [¶][vnujar-gh]      | Helps you catch unintended mistakes in your HTML, CSS, and SVG. |
+  |                           |                     | **Bootstrap-only tools**<sup>(<a name="03">3</a>)</sup> |
+  | [shjs][shjs-hp]           | [¶][shjs-gh]        | Unix shell commands for Node.js |
   | [xenv][xenv-hp]           | [¶][xenv-gh]        | Run scripts that set and use environment variables across platforms |
 
 Notes:
@@ -57,11 +58,19 @@ Notes:
 <sup>([1](#01))</sup> The jQuery library will progressively be phased out in 2020 and will essentially remain for legacy
 projects.
 
-1.  We currently standardise on [rollup][rollup-hp] for the bundling of Javacsript modules; essentially because this is the tool
-    used by the Bootstrap project in their build toolchain. However, [esbuild][esbuild-gh] appears to be an excellent contender,
-    written in Go, and self-described as _an extremely fast Javascript/Typescript bundler and minifier_. This should be futher
-    investigated.
+<sup>([2](#02))</sup> We currently standardise on [rollup][rollup-hp] for the bundling of Javacsript modules; essentially because
+this is the tool used by the Bootstrap project in their build toolchain. However, [esbuild][esbuild-gh] appears to be an excellent
+contender, written in Go, and self-described as _an extremely fast Javascript/Typescript bundler and minifier_. This should be
+futher investigated.
 
+<sup>([3](#03))</sup> The tools enumerated in this section are used in the Bootstrap build workflow but are useless with the
+[make-bootstrap] `make(1)`-based workflow. They will most probably be removed from this stack in a near future.
+
+<sup>([4](#04))</sup> The Bootstrap project now makes use of Hugo instead of Jekyll. We favour neither and have yet to find a
+generator that matches our requirements, or build it form scratch.
+
+
+  [make-bootstrap]:     https://githubṅcom/ISLEcode/make-bootstrap
   [atpfix-gh]:          https://github.com/postcss/autoprefixer
   [atpfix-hp]:          #
   [bcli-gh]:            https://github.com/babel/babel
