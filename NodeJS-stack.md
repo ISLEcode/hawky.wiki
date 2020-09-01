@@ -8,7 +8,6 @@
   | [bwatch][bwatch-hp]       | [¶][bwatch-gh]      | Checks file sizes, ensuring bundled browser assets don't jump in file size |
   | [ccss][ccss-hp]           | [¶][ccss-gh]        | Fast and efficient CSS optimizer for any modern browser |
   | [ccsscli][ccsscli-hp]     | [¶][ccsscli-gh]     | Command-line interface to clean-css - fast and efficient CSS optimizer |
-  | [esbuild][esbuild-gh]     |                     | Extremely fast Javascript/Typescript bundler and minifier |
   | [eslcorn][eslcorn-hp]     | [¶][eslcorn-gh]     | Various awesome ESLint rules |
   | [eslimp][eslimp-hp]       | [¶][eslimp-gh]      | Support linting of ES2015+ (ES6+) import/export syntax |
   | [eslint][eslint-hp]       | [¶][eslint-gh]      | Identify and report on patterns found in ECMAScript/JavaScript code |
@@ -49,6 +48,13 @@
   | [terser][terser-hp]       | [¶][terser-gh]      | A JavaScript parser and mangler/compressor toolkit for ES6+ |
   | [vnujar][vnujar-hp]       | [¶][vnujar-gh]      | Helps you catch unintended mistakes in your HTML, CSS, and SVG. |
   | [xenv][xenv-hp]           | [¶][xenv-gh]        | Run scripts that set and use environment variables across platforms |
+
+Notes:
+
+1.  We currently standardise on [rollup][rollup-hp] for the bundling of Javacsript modules; essentially because this is the tool
+    used by the Bootstrap project in their build toolchain. However, [esbuild][esbuild-gh] appears to be an excellent contender,
+    written in Go, and self-described as _an extremely fast Javascript/Typescript bundler and minifier_. This should be futher
+    investigated.
 
   [atpfix-gh]:          https://github.com/postcss/autoprefixer
   [atpfix-hp]:          #
