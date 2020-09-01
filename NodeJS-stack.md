@@ -11,8 +11,9 @@
   | [eslcorn][eslcorn-hp]     | [¶][eslcorn-gh]     | Various awesome ESLint rules |
   | [eslimp][eslimp-hp]       | [¶][eslimp-gh]      | Support linting of ES2015+ (ES6+) import/export syntax |
   | [eslint][eslint-hp]       | [¶][eslint-gh]      | Identify and report on patterns found in ECMAScript/JavaScript code |
-  | [eslxo][eslxo-hp]         | [¶][eslxo-gh]       | Opinionated but configurable ESLint wrapper with lots of goodies included. |
-  | [fusv][fusv-hp]           | [¶][fusv-gh]        | A simple tool to check for unused Sass variables in a directory. |
+  | [eslxo][eslxo-hp]         | [¶][eslxo-gh]       | Opinionated but configurable ESLint wrapper with lots of goodies included |
+  | [esbuild][esbuild-gh]     |                     | Extremely fast Javascript/Typescript bundler and minifier |
+  | [fusv][fusv-hp]           | [¶][fusv-gh]        | A simple tool to check for unused Sass variables in a directory |
   | [glob][glob-hp]           | [¶][glob-gh]        | Match files using the patterns the shell uses, like stars and stuff |
   | [hamsim][hamsim-hp]       | [¶][hamsim-gh]      | Simulate gestures |
   | [hugobin][hugobin-hp]     | [¶][hugobin-gh]     | Binary wrapper for Hugo |
@@ -65,6 +66,7 @@
   [ccss-hp]:            #
   [ccsscli-gh]:         https://github.com/jakubpawlowicz/clean-css-cli
   [ccsscli-hp]:         #
+  [esbuild-gh]:         https://github.com/evanw/esbuild
   [eslcorn-gh]:         https://github.com/sindresorhus/eslint-plugin-unicorn
   [eslcorn-hp]:         #
   [eslimp-gh]:          https://github.com/benmosher/eslint-plugin-import
