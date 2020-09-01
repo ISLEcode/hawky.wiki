@@ -1,15 +1,14 @@
   | | | Table of contents |
   | -----------------: |-| :---------------------------------------------------------------------------------------------------- |
   | [Babel](#s1)              |                     | Backward Javascript compatibility for ES.Next
-  |                           |                     | **General purpose build utilities** |
   |                           |                     | <a name="s1"></a>**Babel and related** |
-  |                           |                     | **Front-end build tool** |
-  | [atpfix][atpfix-hp]       | [¶][atpfix-gh]      | PostCSS plugin to parse CSS and add vendor prefixes to CSS rules |
   | [bcli][bcli-hp]           | [¶][bcli-gh]        | Babel command line |
   | [bcore][bcore-hp]         | [¶][bcore-gh]       | Babel compiler core |
   | [bpenv][bpenv-hp]         | [¶][bpenv-gh]       | A Babel preset for each environment |
   | [bpors][bpors-hp]         | [¶][bpors-gh]       | Compile object rest and spread to ES5 |
   | [bwatch][bwatch-hp]       | [¶][bwatch-gh]      | Checks file sizes, ensuring bundled browser assets don't jump in file size |
+  |                           |                     | **Front-end build tool** |
+  | [atpfix][atpfix-hp]       | [¶][atpfix-gh]      | PostCSS plugin to parse CSS and add vendor prefixes to CSS rules |
   | [ccss][ccss-hp]           | [¶][ccss-gh]        | Fast and efficient CSS optimizer for any modern browser |
   | [ccsscli][ccsscli-hp]     | [¶][ccsscli-gh]     | Command-line interface to clean-css - fast and efficient CSS optimizer |
   | [eslcorn][eslcorn-hp]     | [¶][eslcorn-gh]     | Various awesome ESLint rules |
@@ -22,7 +21,7 @@
   | [hugobin][hugobin-hp]     | [¶][hugobin-gh]     | Binary wrapper for Hugo<sup>(<a name="04"></a>[4](#n04))</sup> |
   | [ip][ip-hp]               | [¶][ip-gh]          | IP address utilities |
   | [istbul][istbul-hp]       | [¶][istbul-gh]      | JavaScript test coverage made simple |
-  | [jasmin][jasmin-hp]       | [¶][jasmin-gh]      | Behavior Driven Development testing framework for JavaScript |
+  | [jasmin][jasmin-hp]       | [¶][jasmin-gh]      | Behaviour driven testing framework for JavaScript |
   | [jquery][jquery-hp]       | [¶][jquery-gh]      | Fast, small, and feature-rich JavaScript library<sup>(<a name="01"></a>[4](#n01))</sup> |
   | [karbst][karbst-hp]       | [¶][karbst-gh]      | Use any browser on BrowserStack! |
   | [karchr][karchr-hp]       | [¶][karchr-gh]      | Launcher for Google Chrome, Google Chrome Canary and Google Chromium |
@@ -77,7 +76,7 @@ generator that matches our requirements, or build it form scratch.
 
   [make-bootstrap]:     https://github.com/ISLEcode/make-bootstrap
   [atpfix-gh]:          https://github.com/postcss/autoprefixer
-  [atpfix-hp]:          #
+  [atpfix-hp]:          https://twitter.com/autoprefixer
   [bcli-gh]:            https://github.com/babel/babel
   [bcli-hp]:            https://babeljs.io/
   [bcore-gh]:           https://github.com/babel/babel
