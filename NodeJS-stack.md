@@ -70,7 +70,7 @@ futher investigated.
 generator that matches our requirements, or build it form scratch.
 
 
-  [make-bootstrap]:     https://githubṅcom/ISLEcode/make-bootstrap
+  [make-bootstrap]:     https://github.com/ISLEcode/make-bootstrap
   [atpfix-gh]:          https://github.com/postcss/autoprefixer
   [atpfix-hp]:          #
   [bcli-gh]:            https://github.com/babel/babel
